@@ -1,0 +1,1 @@
+import{it as Qg}from"./chunk-DYvI7JZF.js";import{a as f}from"./chunk-CWr3rw93.js";var i=class r{transform(e,n,o){return n&&e!==null&&e!==void 0?f(e,n,o):``}static ɵfac=function(n){return new(n||r)};static ɵpipe=Qg({name:`kMoney`,type:r,pure:!0})};export{i as t};
