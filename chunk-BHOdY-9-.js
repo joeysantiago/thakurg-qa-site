@@ -1,1 +1,0 @@
-import{it as Qg}from"./chunk-DYvI7JZF.js";import{l as y}from"./chunk-CWr3rw93.js";var n=class r{transform(e){return y(e)}static ɵfac=function(a){return new(a||r)};static ɵpipe=Qg({name:`kDate`,type:r,pure:!0})};export{n as t};
